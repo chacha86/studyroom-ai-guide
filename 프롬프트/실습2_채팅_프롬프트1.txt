@@ -1,0 +1,57 @@
+팀 프로젝트(스터디룸 예약 서비스)에 피드백을 주려고 해. 이번에 확인할 것은 기획서 F06 "관리자만 스터디룸을 등록할 수 있고, 일반 회원은 403을 받는다"가 지켜지는지야.
+
+아래는 내가 가진 자료 목록이야(파일 이름만).
+- 요구사항.md (기획서)
+- API_명세.md
+- 테스트결과.txt
+- 커밋기록.csv
+- .gitignore
+- README.md
+- build.gradle
+- settings.gradle
+- src/main/java/com/studyroom/StudyroomApplication.java
+- src/main/java/com/studyroom/admin/AdminRoomController.java
+- src/main/java/com/studyroom/admin/CreateRoomRequest.java
+- src/main/java/com/studyroom/global/auth/AdminOnly.java
+- src/main/java/com/studyroom/global/auth/AdminOnlyInterceptor.java
+- src/main/java/com/studyroom/global/auth/AuthInterceptor.java
+- src/main/java/com/studyroom/global/auth/TokenStore.java
+- src/main/java/com/studyroom/global/config/AsyncConfig.java
+- src/main/java/com/studyroom/global/config/SecurityConfig.java
+- src/main/java/com/studyroom/global/config/WebConfig.java
+- src/main/java/com/studyroom/member/AuthController.java
+- src/main/java/com/studyroom/member/Member.java
+- src/main/java/com/studyroom/member/MemberRepository.java
+- src/main/java/com/studyroom/member/MemberRole.java
+- src/main/java/com/studyroom/member/MemberService.java
+- src/main/java/com/studyroom/member/dto/LoginRequest.java
+- src/main/java/com/studyroom/member/dto/LoginResponse.java
+- src/main/java/com/studyroom/member/dto/SignupRequest.java
+- src/main/java/com/studyroom/notification/LoggingMailSender.java
+- src/main/java/com/studyroom/notification/MailSender.java
+- src/main/java/com/studyroom/notification/ReservationCreatedEvent.java
+- src/main/java/com/studyroom/notification/ReservationMailListener.java
+- src/main/java/com/studyroom/reservation/MyReservationService.java
+- src/main/java/com/studyroom/reservation/Reservation.java
+- src/main/java/com/studyroom/reservation/ReservationController.java
+- src/main/java/com/studyroom/reservation/ReservationRepository.java
+- src/main/java/com/studyroom/reservation/ReservationService.java
+- src/main/java/com/studyroom/reservation/ReservationStatus.java
+- src/main/java/com/studyroom/reservation/dto/CreateReservationRequest.java
+- src/main/java/com/studyroom/reservation/dto/MyReservationResponse.java
+- src/main/java/com/studyroom/room/RoomController.java
+- src/main/java/com/studyroom/room/RoomQueryService.java
+- src/main/java/com/studyroom/room/StudyRoom.java
+- src/main/java/com/studyroom/room/StudyRoomRepository.java
+- src/main/java/com/studyroom/room/dto/RoomResponse.java
+- src/main/resources/application.yml
+- src/test/java/com/studyroom/member/AuthControllerTest.java
+- src/test/java/com/studyroom/member/AuthServiceTest.java
+- src/test/java/com/studyroom/notification/NotificationTest.java
+- src/test/java/com/studyroom/reservation/CancelServiceTest.java
+- src/test/java/com/studyroom/reservation/MyReservationTest.java
+- src/test/java/com/studyroom/reservation/ReservationConcurrencyTest.java
+- src/test/java/com/studyroom/reservation/ReservationServiceTest.java
+- src/test/java/com/studyroom/room/RoomQueryTest.java
+
+이 약속을 확인하려면 어떤 파일을 봐야 하는지 골라 줘. 파일마다 왜 필요한지 한 줄씩. 필요 없는 건 빼고, 아직 내용을 안 봤으니 판정은 하지 마.
