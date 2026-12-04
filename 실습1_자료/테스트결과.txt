@@ -1,0 +1,19 @@
+> Task :test
+
+AuthServiceTest > [F01] 올바른 비밀번호로 로그인된다 PASSED
+AuthServiceTest > [F01] 이메일 중복 가입은 거절된다 PASSED
+AuthControllerTest > 잘못된 비밀번호로는 로그인되지 않는다 PASSED
+RoomQueryTest > [F02] 지역으로 걸러 조회된다 PASSED
+RoomQueryTest > [F02] 한 페이지에 20개씩 조회된다 PASSED
+ReservationServiceTest > [F03] 겹치는 시간대 예약은 거절된다 PASSED
+ReservationServiceTest > [F03] 예약이 생성된다 PASSED
+ReservationConcurrencyTest > [F03] 동시에 10명이 같은 시간대를 예약하면 1건만 성공한다 PASSED
+CancelServiceTest > [F04] 시작 2시간 전에는 취소된다 PASSED
+CancelServiceTest > [F04] 시작 30분 전에는 취소가 거절된다 PASSED
+MyReservationTest > [F05] 본인 예약만 조회된다 PASSED
+MyReservationTest > 다가오는 순으로 정렬된다 PASSED
+NotificationTest > [F07] 메일 발송 실패 시 재시도한다 FAILED
+NotificationTest > [F07] 예약 확정 시 메일이 발송된다 FAILED
+
+14 tests completed, 2 failed
+BUILD FAILED
